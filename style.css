@@ -405,7 +405,6 @@
         @media (max-width: 600px) {
 
             html, body {
-                position: relative;
                 width: 100%;
                 height: auto;
                 overflow-x: hidden;
@@ -424,6 +423,20 @@
                 padding: 50px;
                 transition: 0.4s ease;
                 box-shadow: -5px 0 15px rgba(0,0,0,0.05);
+            }
+
+            .about-grid {
+                overflow: hidden;
+            }
+            .about-grid img{
+                object-fit: cover;
+            }
+            .about-grid .about-text {
+                overflow-x: hidden;
+                text-align: center;
+            }
+            .about-grid .about-text .stat-item h4{
+                font-size: 5.5vw;
             }
             .nav-links.active { right: 0; }
             .mobile-menu-btn { display: block; }
